@@ -52,7 +52,7 @@ Autonomous Vehicle Test Driver / Systems Operator
 January 2026 – Present
 
 ### Waymo (Transdev)
-Autonomous Systems Technician  
+Autonomous Systems Test Driver
 April 2021 – January 2023
 
 ---
